@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18)
+project(SmartTrafficSimulator LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+file(GLOB_RECURSE SRC CONFIGURE_DEPENDS "src/*.cpp" "src/*.h")
+add_executable(simulator ${SRC})
